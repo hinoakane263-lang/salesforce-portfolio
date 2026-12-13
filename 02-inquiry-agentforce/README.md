@@ -4,7 +4,7 @@
 - 状態：要件定義中
 - 区分：個人開発
 - エンドユーザー：佐々木さん（問い合わせ対応担当）
-- 要件定義書：未作成
+- 要件定義書：[Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1rh6wSRx5Fa2JQ7B6MzXP2c-YUqUJcQtTa7D_CwoGCHQ/edit?usp=drivesdk)
 - 要件定義書スナップショット：未作成
 
 ## 困りごと
@@ -35,4 +35,3 @@
 ## 残っている課題
 
 - 佐々木さんへのヒアリングで、問い合わせの種類・振り分け先・優先度の決め方を確認する
-- 要件定義書（Googleスプレッドシート）を作成し、このREADMEにリンクする
