@@ -5,7 +5,7 @@
 - 区分：個人開発
 - エンドユーザー：佐々木さん（問い合わせ対応担当）
 - 要件定義書：[Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1rh6wSRx5Fa2JQ7B6MzXP2c-YUqUJcQtTa7D_CwoGCHQ/edit?usp=drivesdk)
-- 要件定義書スナップショット：未作成
+- 要件定義書スナップショット：[要件定義書スナップショット](https://github.com/hinoakane263-lang/salesforce-portfolio/blob/main/02-inquiry-agentforce/問い合わせ自動振り分けPJ.xlsx)
 
 ## 困りごと
 
