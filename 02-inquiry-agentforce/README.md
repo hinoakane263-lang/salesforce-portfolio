@@ -5,7 +5,7 @@
 - 区分：個人開発
 - エンドユーザー：佐々木さん（模擬顧客、問い合わせ対応担当）
 - 要件定義書：[Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1rh6wSRx5Fa2JQ7B6MzXP2c-YUqUJcQtTa7D_CwoGCHQ/edit?usp=drivesdk)
-- 要件定義書スナップショット：[requirements-2027-01-01.xlsx](02-inquiry-agentforce/問い合わせ自動振り分けPJ-2.xlsx)
+- 要件定義書スナップショット：[問い合わせ自動振り分けPJ.xlsx](%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E8%87%AA%E5%8B%95%E6%8C%AF%E3%82%8A%E5%88%86%E3%81%91PJ.xlsx)
 
 ## 困りごと
 
@@ -49,7 +49,6 @@
 ## 残っている課題
 
 - 動作画面スクショを掲載する
-- 要件定義書スナップショットを作成する
 
 ## 関連ドキュメント
 
