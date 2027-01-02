@@ -37,6 +37,20 @@
 - Agentforce Service AgentによるFAQ一次回答、受付・起票、ケース状況確認
 - エンタイトルメント管理による大口顧客の初回返信期限管理
 
+## 実装画面
+
+### Flow全体とキュー取得
+
+![Flow全体とキュー取得（GetQueue_Usage）](images/pj2-flow-queue.png)
+
+*Flow「ケース割り当て」全体と、Groupオブジェクトから担当キュー（DeveloperName = CS_Support、Type = Queue）を取得する「キューを取得」要素。*
+
+### ケース更新
+
+![Flow全体とケース更新（UpdateCase_Usage）](images/pj2-flow-update.png)
+
+*Flow「ケース割り当て」全体と、判定結果（担当キュー・優先度・判定フラグ）をケースへ反映する「ケース更新_使い方」要素。*
+
 ## テスト結果
 
 - 初期データ30件で期待結果と30/30一致
