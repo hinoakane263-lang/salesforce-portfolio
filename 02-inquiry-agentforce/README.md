@@ -51,6 +51,42 @@
 
 *Flow「ケース割り当て」全体と、判定結果（担当キュー・優先度・判定フラグ）をケースへ反映する「ケース更新_使い方」要素。*
 
+### エージェントサマリー
+
+![エージェントサマリー](images/pj2-agent-summary.png)
+
+*Agentforce Service Agentのエージェントサマリー。*
+
+### エージェントレベル指示
+
+![エージェントレベル指示](images/pj2-agent-system.png)
+
+*エージェント全体に適用するエージェントレベル指示。*
+
+### General FAQ推論指示
+
+![General FAQ推論指示](images/pj2-general-faq.png)
+
+*General FAQトピックの推論指示。*
+
+### Case Management推論指示
+
+![Case Management推論指示](images/pj2-case-management.png)
+
+*Case Managementトピックの推論指示。*
+
+### サブエージェントの役割
+
+| サブエージェント | 役割 |
+| --- | --- |
+| Agent Router | 問い合わせ内容に応じて、適切なサブエージェントへ振り分ける |
+| Service Customer Verification | ケース状況の確認などに先立ち、顧客の本人確認を行う |
+| General FAQ | よくある質問に対して一次回答を行う |
+| Case Management | 問い合わせの受付・起票やケース状況の確認を支援する |
+| Escalation | 人の対応が必要な問い合わせを担当者へ引き継ぐ |
+| Off Topic | 対応範囲外の話題に対して、対応可能な内容を案内する |
+| Ambiguous Question | 内容が曖昧な質問に対して、確認や聞き直しを行う |
+
 ## テスト結果
 
 - 初期データ30件で期待結果と30/30一致
