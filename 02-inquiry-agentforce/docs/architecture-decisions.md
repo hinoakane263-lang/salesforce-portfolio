@@ -353,7 +353,7 @@ FAQ一次回答は使い方とパスワード再設定の一般手順までと�
 | 判断時期 | 2027-01-02 |
 | ステータス | 採用 |
 | 関連資材 | エージェントレベル指示、Agent Router、General FAQ、Case Management、Escalation（Agentforceバージョン4） |
-| 関連課題 | ISSUE-009（issue-resolution.md） |
+| 関連課題 | ISSUE-006（issue-resolution.md） |
 | 関連テスト | Previewテスト3件（請求質問／解約申し出／FAQ未解決＋同意） |
 
 #### 1. 背景・業務課題
